@@ -14,6 +14,6 @@ Interesse an Softwareentwicklung, Datenbanken und IT-gestützten Geschäftsproze
 
 📫 Kontakt:
 - E-Mail: bilalalrahmani@gmail.com  
-- LinkedIn: (folgt)
+
 
 Ich freue mich auf Austausch, Zusammenarbeit und neue Herausforderungen!
